@@ -1,0 +1,28 @@
+GARAGE 53 BURGER — SITE MULTIPÁGINAS
+===================================
+Páginas:
+- index.html: início
+- cardapio.html: vitrine de produtos e acesso ao cardápio oficial
+- delivery.html: área incorporada para CardápioWeb e iFood
+- galeria.html: galeria com visualização ampliada
+- sobre.html: apresentação institucional
+- contato.html: canais de contato
+
+Arquivos:
+- style.css: identidade visual responsiva
+- script.js: menu mobile, animações e galeria
+- assets/: quatro fotografias originais recebidas
+
+Integração com serviços:
+A página delivery.html tenta exibir CardápioWeb/iFood em iframe para que o visitante permaneça no site.
+Alguns serviços bloqueiam incorporação por políticas de segurança (X-Frame-Options/CSP).
+Por isso, cada opção também tem um botão para abrir o serviço oficial em outra aba.
+Não há proxy ou tentativa de contornar essas proteções.
+
+Como publicar:
+Envie todos os arquivos e a pasta assets para o mesmo repositório do GitHub Pages.
+Mantenha os nomes e a estrutura de pastas.
+
+Observações:
+As fotografias são originais do estabelecimento. Os nomes BURGER 01–04 são apenas identificadores editoriais;
+ingredientes, nomes comerciais e preços devem ser conferidos no cardápio oficial.
